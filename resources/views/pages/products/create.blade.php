@@ -103,17 +103,17 @@
                                 <label class="form-label">Category</label>
                                 <div class="selectgroup w-100">
                                     <label class="selectgroup-item">
-                                        <input type="radio" name="category" value="minuman" class="selectgroup-input"
+                                        <input type="radio" name="category" value="toko" class="selectgroup-input"
                                             checked="">
-                                        <span class="selectgroup-button">Minuman</span>
+                                        <span class="selectgroup-button">Toko</span>
                                     </label>
                                     <label class="selectgroup-item">
-                                        <input type="radio" name="category" value="makanan" class="selectgroup-input">
-                                        <span class="selectgroup-button">Makanan</span>
+                                        <input type="radio" name="category" value="sembako" class="selectgroup-input">
+                                        <span class="selectgroup-button">Sembako</span>
                                     </label>
                                     <label class="selectgroup-item">
-                                        <input type="radio" name="category" value="other" class="selectgroup-input">
-                                        <span class="selectgroup-button">Other</span>
+                                        <input type="radio" name="category" value="retail" class="selectgroup-input">
+                                        <span class="selectgroup-button">Retail</span>
                                     </label>
                                 </div>
                             </div>

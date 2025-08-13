@@ -90,12 +90,12 @@
 
                                                 <td>
                                                     {{-- {{ $product->category }} --}}
-                                                    @if ($data->category == 'minuman')
-                                                        Minuman
-                                                    @elseif ($data->category == 'makanan')
-                                                        Makanan
-                                                    @elseif ($data->category == 'other')
-                                                        Other
+                                                    @if ($data->category == 'toko')
+                                                        Toko
+                                                    @elseif ($data->category == 'sembako')
+                                                        Sembako
+                                                    @elseif ($data->category == 'retail')
+                                                        Retail
                                                     @endif
                                                 </td>
                                                 <td>

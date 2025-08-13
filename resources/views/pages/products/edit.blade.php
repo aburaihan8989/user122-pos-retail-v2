@@ -104,19 +104,19 @@
                                 <label class="form-label">Category</label>
                                 <div class="selectgroup w-100">
                                     <label class="selectgroup-item">
-                                        <input type="radio" name="category" value="minuman" class="selectgroup-input"
-                                            @if ($product->category == 'minuman') checked @endif>
-                                        <span class="selectgroup-button">Minuman</span>
+                                        <input type="radio" name="category" value="toko" class="selectgroup-input"
+                                            @if ($product->category == 'toko') checked @endif>
+                                        <span class="selectgroup-button">Toko</span>
                                     </label>
                                     <label class="selectgroup-item">
-                                        <input type="radio" name="category" value="makanan" class="selectgroup-input"
-                                            @if ($product->category == 'makanan') checked @endif>
-                                        <span class="selectgroup-button">Makanan</span>
+                                        <input type="radio" name="category" value="sembako" class="selectgroup-input"
+                                            @if ($product->category == 'sembako') checked @endif>
+                                        <span class="selectgroup-button">Sembako</span>
                                     </label>
                                     <label class="selectgroup-item">
-                                        <input type="radio" name="category" value="other" class="selectgroup-input"
-                                            @if ($product->category == 'other') checked @endif>
-                                        <span class="selectgroup-button">Other</span>
+                                        <input type="radio" name="category" value="retail" class="selectgroup-input"
+                                            @if ($product->category == 'retail') checked @endif>
+                                        <span class="selectgroup-button">Retail</span>
                                     </label>
                                 </div>
                             </div>
